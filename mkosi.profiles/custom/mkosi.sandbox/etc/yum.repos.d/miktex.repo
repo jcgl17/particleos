@@ -1,0 +1,6 @@
+[miktex-fedora-44]
+name=MiKTeX Fedora 44
+baseurl=https://miktex.org/download/fedora/44/
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/miktex.org.key
