@@ -26,7 +26,7 @@ enable power-profiles-daemon.service
 enable preset-global.service
 
 enable gdm.service
-enable sddm.service
+enable plasmalogin.service
 
 # Prefer socket activated SSH over daemon SSH
 disable sshd.service
